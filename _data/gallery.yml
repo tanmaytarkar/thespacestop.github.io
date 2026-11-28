@@ -1,0 +1,13 @@
+# To add a photo: upload it to assets/images/ and add 4 lines here.
+- file: conjunction.jpg
+  title: The Great Conjunction of 2020
+  text: Captured through a telescope on 21 December 2020. Saturn and Jupiter will not be this close again until 2040.
+- file: moon.jpg
+  title: Moon through the telescope
+  text: The easiest object to start with. Visible to the naked eye, but far more fun through a telescope.
+- file: saturn.jpg
+  title: Saturn through the telescope
+  text: My most successful astrophotograph so far, the lord of the rings.
+- file: jupiter.jpg
+  title: Jupiter through the telescope
+  text: Swirling red bands and the four largest moons, the Galilean moons.

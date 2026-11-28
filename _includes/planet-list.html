@@ -1,0 +1,8 @@
+<section class="planets" aria-label="Explore the site">
+  <h2>Choose a planet</h2>
+  <ul>
+  {% for p in site.data.planets %}
+    <li><a href="{{ p.url | relative_url }}"><i class="dot {{ p.look }}" aria-hidden="true"></i><strong>{{ p.name }}</strong><span>{{ p.desc }}</span></a></li>
+  {% endfor %}
+  </ul>
+</section>

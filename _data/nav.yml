@@ -1,0 +1,6 @@
+- {title: Home, url: /}
+- {title: Blog, url: /blog/}
+- {title: Gallery, url: /gallery/}
+- {title: Learn, url: /learn/}
+- {title: News, url: /news/}
+- {title: Contact, url: /contact/}

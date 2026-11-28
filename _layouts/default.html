@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title and page.url != '/' %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ page.excerpt | default: site.description }}">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/images/favicon-32.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/images/apple-touch-icon.png' | relative_url }}">
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/images/logo.png' | relative_url }}" alt="" width="52" height="42">The Space Stop</a>
+  <nav aria-label="Main">
+    {% for n in site.data.nav %}<a href="{{ n.url | relative_url }}"{% if page.url == n.url or page.url contains n.url and n.url != '/' %} aria-current="page"{% endif %}>{{ n.title }}</a>{% endfor %}
+  </nav>
+</header>
+<main id="main">{{ content }}</main>
+<footer>
+  <div class="prefs"><button class="pref" id="pref-motion" type="button" aria-pressed="false">Pause motion</button><button class="pref" id="pref-contrast" type="button" aria-pressed="false">High contrast</button></div>
+  <p>{{ site.tagline }}</p>
+  <p>© {{ 'now' | date: '%Y' }} {{ site.author }} · <a href="{{ site.instagram }}">Instagram</a> · <a href="{{ site.twitter }}">Twitter</a></p>
+</footer>
+<script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
+</body>
+</html>

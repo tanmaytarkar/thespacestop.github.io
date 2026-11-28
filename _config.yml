@@ -3,8 +3,8 @@ title: The Space Stop
 tagline: Stay curious! Get some space!
 description: Astronomy, astrophotography and stories from under the night sky, by Tanmay Tarkar.
 author: Tanmay Tarkar
-url: "https://thespacestop.com"      # <- your real domain
-#instagram: "https://www.instagram.com/"   # <- your profile links
+url: "https://YOURDOMAIN.com"      # <- your real domain
+instagram: "https://www.instagram.com/"   # <- your profile links
 twitter: "https://twitter.com/"
 formspree_id: "YOUR_FORM_ID"      # <- from formspree.io (free), see README
 permalink: /blog/:title/

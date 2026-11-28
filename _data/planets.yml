@@ -1,0 +1,44 @@
+# Each planet is a link on the home page solar system.
+# To edit: change name/url/desc. To add one, copy a block and give it
+# a new orbit radius (r), speed (seconds per lap) and start angle.
+# look = earth | jupiter | saturn | mars | ice
+- name: Blog
+  url: /blog/
+  desc: Stories and guides from under the night sky.
+  look: earth
+  r: 22      # orbit radius, % of the diagram
+  size: 8    # planet size
+  seconds: 40
+  angle: 20
+- name: Learn
+  url: /learn/
+  desc: Beginner guides, my gear and useful resources.
+  look: jupiter
+  r: 29
+  size: 9
+  seconds: 55
+  angle: 140
+- name: Gallery
+  url: /gallery/
+  desc: Astrophotos of the Moon, Saturn and Jupiter.
+  look: saturn
+  r: 36
+  size: 8
+  seconds: 75
+  angle: 250
+- name: News
+  url: /news/
+  desc: Sky events and space news.
+  look: mars
+  r: 42
+  size: 6.5
+  seconds: 95
+  angle: 60
+- name: Contact
+  url: /contact/
+  desc: Share your celestial story.
+  look: ice
+  r: 47.5
+  size: 6.5
+  seconds: 120
+  angle: 300

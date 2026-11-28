@@ -1,0 +1,8 @@
+<div class="system" role="group" aria-label="Solar system of site sections. Use the list below to navigate.">
+  <img class="sun" src="{{ '/assets/images/logo.png' | relative_url }}" alt="The Space Stop logo">
+  {% for p in site.data.planets %}
+  <div class="orbit" aria-hidden="true" style="--r:{{ p.r }}%;--t:{{ p.seconds }}s;--a:{{ p.angle }}deg;--d:{{ p.angle | times: p.seconds | divided_by: 360.0 | times: -1 }}s">
+    <a class="pl {{ p.look }}" href="{{ p.url | relative_url }}" tabindex="-1" data-tip="{{ p.desc }}" style="--s:{{ p.size }}cqw"><span class="lbl">{{ p.name }}</span></a>
+  </div>
+  {% endfor %}
+</div>

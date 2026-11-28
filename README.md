@@ -7,6 +7,8 @@ A free static site for GitHub Pages. You pay only for the domain.
 |---|---|
 | Site title, links, form ID | `_config.yml` |
 | Menu | `_data/nav.yml` |
+| Home-page solar system (planets, speeds, colours) | `_data/planets.yml` |
+| Starfield, motion/contrast buttons | `assets/js/site.js` |
 | Gallery photos | add a file to `assets/images/`, then 4 lines in `_data/gallery.yml` |
 | New blog post | new file in `_posts/` named `YYYY-MM-DD-title.md` (copy an existing one for the top block) |
 | Home, Learn, Gear, News, Resources | `index.html`, `learn.md`, `gear.md`, `news.md`, `resources.md` |
@@ -34,3 +36,8 @@ DNS can take from minutes to a few hours. Check GitHub's current IP list at docs
 
 ## 4. Make the form work
 Sign up free at formspree.io, create a form, and paste its ID (the part after `/f/`) into `formspree_id` in `_config.yml`.
+
+## The solar system on the home page
+Each planet in `_data/planets.yml` is a link. Change `name`, `url` and `desc` to point it at any page. To add a planet, copy a block and give it its own `r` (orbit radius, keep between 20 and 48), `seconds` (time for one lap, bigger is slower), `angle` (start position) and `look` (earth, jupiter, saturn, mars or ice). The list of cards under the diagram is generated from the same file, so the two always match.
+
+Visitors can pause motion and switch to high contrast from the footer. Their system settings (reduced motion, more contrast) are respected automatically.
