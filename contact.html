@@ -1,0 +1,14 @@
+---
+layout: default
+title: Contact
+permalink: /contact/
+---
+<section class="wrap prose"><h1>Share your story</h1>
+<p>I'd love to hear your celestial story. Describe what drives you to pursue astronomy, and the best ones may be featured on the blog.</p>
+<form action="https://formspree.io/f/{{ site.formspree_id }}" method="POST">
+  <label>Name <input name="name" required autocomplete="name"></label>
+  <label>Email <input type="email" name="email" required autocomplete="email"></label>
+  <label>Your story <textarea name="message" rows="7" required></textarea></label>
+  <input type="hidden" name="_next" value="{{ site.url }}/thanks/">
+  <button type="submit">Send my story</button>
+</form></section>

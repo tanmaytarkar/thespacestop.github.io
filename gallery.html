@@ -1,0 +1,20 @@
+---
+layout: default
+title: Gallery
+permalink: /gallery/
+---
+<section class="wrap"><h1>Astrophotography</h1>
+<p class="prose">Photos taken through my Bresser telescope. Select a photo to enlarge it.</p>
+<div class="grid">
+{% for g in site.data.gallery %}
+ <figure><button class="thumb" data-full="{{ '/assets/images/' | append: g.file | relative_url }}" data-alt="{{ g.title }}">
+  <img src="{{ '/assets/images/' | append: g.file | relative_url }}" alt="{{ g.title }}" loading="lazy"></button>
+  <figcaption><strong>{{ g.title }}</strong><span>{{ g.text }}</span></figcaption></figure>
+{% endfor %}
+</div></section>
+<dialog id="box"><form method="dialog"><img id="big" alt=""><button>Close</button></form></dialog>
+<script>
+const box=document.getElementById('box'),big=document.getElementById('big');
+document.querySelectorAll('.thumb').forEach(b=>b.addEventListener('click',()=>{big.src=b.dataset.full;big.alt=b.dataset.alt;box.showModal()}));
+box.addEventListener('click',e=>{if(e.target===box)box.close()});
+</script>
