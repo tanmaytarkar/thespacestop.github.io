@@ -96,7 +96,7 @@ footer{text-align:center;color:var(--muted);padding:3rem 1rem;border-top:1px sol
 body.home{
   background-image:
     linear-gradient(rgba(8,12,26,.6), rgba(8,12,26,.92)),
-    url("../images/hero-bg.jpg");
+    url("../images/moon.jpg");
   background-size:cover;
   background-position:center;
   background-attachment:fixed;
