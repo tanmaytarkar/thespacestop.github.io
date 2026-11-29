@@ -93,3 +93,11 @@ footer{text-align:center;color:var(--muted);padding:3rem 1rem;border-top:1px sol
 @view-transition{navigation:auto}
 @media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
 @media(max-width:720px){.hero .system{order:-1;width:100%}}
+body.home{
+  background-image:
+    linear-gradient(rgba(8,12,26,.6), rgba(8,12,26,.92)),
+    url("../images/hero-bg.jpg");
+  background-size:cover;
+  background-position:center;
+  background-attachment:fixed;
+}
